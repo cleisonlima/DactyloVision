@@ -1,8 +1,7 @@
-DATILOVISION - INSTRUCOES
+DACTYLOVISION - INSTRUCOES
 
 IMPORTANTE
-Esta pasta contém os scripts, mas não contém um modelo treinado nem dados de Libras.
-Você precisa coletar exemplos pela webcam e treinar o classificador no seu computador.
+Esta pasta já pode conter dados coletados e um modelo treinado. Se estes arquivos forem removidos ou estiverem desatualizados, execute novamente a coleta e o treinamento.
 
 1) Abra o PowerShell nesta pasta.
 
@@ -33,7 +32,7 @@ Você precisa coletar exemplos pela webcam e treinar o classificador no seu comp
 
 ATALHOS
 - Coleta: A-Z seleciona letra, ESPAÇO salva, ESC sai.
-- Reconhecimento: Q ou ESC sai.
+- Reconhecimento: Q ou ESC sai; ESPAÇO adiciona espaço; BACKSPACE apaga; C limpa.
 
 ARQUIVOS GERADOS
 - dataset/dados_libras.csv: pontos da mão e rótulos coletados.
