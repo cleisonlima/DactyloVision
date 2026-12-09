@@ -1,0 +1,46 @@
+DATILOVISION - INSTRUCOES
+
+IMPORTANTE
+Esta pasta contém os scripts, mas não contém um modelo treinado nem dados de Libras.
+Você precisa coletar exemplos pela webcam e treinar o classificador no seu computador.
+
+1) Abra o PowerShell nesta pasta.
+
+2) Instale as dependências:
+   python -m pip install -r requirements.txt
+
+3) Colete exemplos:
+   python coletar_dados.py
+
+   Na janela da webcam:
+   - Pressione uma tecla de A a Z para selecionar a letra.
+   - Faça a configuração manual correspondente.
+   - Pressione ESPAÇO para salvar um exemplo.
+   - Colete idealmente 50 a 100 exemplos por letra.
+   - Varie um pouco a distância, posição e orientação da mão.
+   - Pressione ESC para terminar.
+
+   Comece com algumas letras estáticas para validar o fluxo.
+   Sinais com movimento (por exemplo H, J, K, X e Z, conforme a variante)
+   não são adequadamente reconhecidos por este classificador de um único frame.
+   A letra Ç também precisa de exemplos próprios, caso faça parte do escopo.
+
+4) Treine o modelo:
+   python treinar_modelo.py
+
+5) Execute o reconhecimento:
+   python libras.py
+
+ATALHOS
+- Coleta: A-Z seleciona letra, ESPAÇO salva, ESC sai.
+- Reconhecimento: Q ou ESC sai.
+
+ARQUIVOS GERADOS
+- dataset/dados_libras.csv: pontos da mão e rótulos coletados.
+- modelo_libras.pkl: classificador treinado.
+
+LIMITACOES
+Este é um protótipo didático de datilologia estática, não um tradutor completo de Libras.
+Não reconhece gramática, palavras, frases, expressões faciais ou movimentos temporais.
+Teste com pessoas diferentes e exemplos independentes antes de avaliar a generalização.
+Use dados coletados com consentimento dos participantes.
